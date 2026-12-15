@@ -134,6 +134,6 @@ Open to entry-level **IT Support**, **Systems Administration**, and **Order Entr
 
 <br/>
 
-[![Connect on LinkedIn](https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ermel-valarezo-parra)
+[![Connect on LinkedIn](https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ermel-valarezo-parra-/)
 
 </div>
